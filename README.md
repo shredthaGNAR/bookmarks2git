@@ -1,3 +1,4 @@
+- [19 Best Free OSINT Tools for Investigations | Debunk.org](https://www.debunk.org/explained/free-osint-tools) #osint#investigation-tools#free-tools#osint-tools
 - [Simturax App Center | Download Apps & Get Fast Codes](https://simturax.com/app-center/) #iptv#playlists#piracy
 - [github.com-Igglybuff-awesome-piracy_-_2022-01-07_17-59-11 : Igglybuff : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/github.com-Igglybuff-awesome-piracy_-_2022-01-07_17-59-11) #piracy#warez#awesome
 - [onemen/firefox-scripts](https://github.com/onemen/firefox-scripts) #firefox#firefox-scripts#fx-autoconfig#userscripts#github-repo
